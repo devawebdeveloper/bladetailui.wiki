@@ -19,5 +19,6 @@ Available components
 
 ***
 
-Example of usage:-
+Example of usage:
+
 `<x-btui-alert type="success" >Success!</x-btui-alert>`
