@@ -9,7 +9,8 @@ Perfectly comfortable with jetstream livewire stack. otherwise, you must install
 
 To install on your laravel project
 
-`composer require devaweb/bladetailui`
+``` composer require devaweb/bladetailui ```
+
 
 Available components
 1. Alert
@@ -30,4 +31,4 @@ Example of usage:
 
 ***
 
-More components are under developing.. It will updated soon.
+More components are under development. It will be updated soon.
