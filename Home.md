@@ -17,6 +17,7 @@ Available components
 7. Hero
 8. Navbar
 
+***
 
-
-
+Example of usage:-
+`<x-btui-alert type="success" >Success!</x-btui-alert>`
